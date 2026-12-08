@@ -214,6 +214,7 @@
 #include "GenericSection1d.h"
 //#include "GenericSectionNd.h"
 #include "SectionAggregator.h"
+#include "FatigueSection.h"
 #include "ParallelSection.h"
 //#include "FiberSection.h"
 #include "FiberSection2d.h"
@@ -2184,6 +2185,9 @@ FEM_ObjectBrokerAllClasses::getNewSection(int classTag)
 
 	case SEC_TAG_Aggregator:
 	     return new SectionAggregator();
+
+	case SEC_TAG_FatigueSection:
+	     return new FatigueSection();
 
 	case SEC_TAG_Parallel:
 	     return new ParallelSection();	     
